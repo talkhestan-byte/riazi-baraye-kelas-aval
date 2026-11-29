@@ -148,7 +148,7 @@ function numberTrain(){
     <div class="question">
       <div class="sub">قطار را از سمت چپ بخوان و به سمت راست ادامه بده.</div>
       <div class="number-line" id="numberTrain" dir="ltr" style="gap:6px;flex-wrap:nowrap">
-        ${sequence.map((v,i)=>`<div class="number-box" style="min-width:48px;padding:12px 8px">${i===missingIndex?'؟':fa(v)}</div>`).join('<span style="font-size:22px;color:#8b83c9">←</span>')}
+        ${sequence.map((v,i)=>`<div class="number-box" style="min-width:48px;padding:12px 8px">${i===missingIndex?'؟':fa(v)}</div>`).join('<span style="font-size:22px;color:#8b83c9">→</span>')}
       </div>
       <div class="sub" style="margin-top:14px">کدام عدد جای علامت سؤال قرار می‌گیرد؟</div>
     </div>
@@ -212,6 +212,6 @@ function visualMath(){
     $('#visualChoices').appendChild(button);
   });
 }
-function challenge(){let tasks=['addition','pattern','place','compare'];shell('چالش قهرمان ریاضی','چهار بازی کوتاه؛ با هر پاسخ درست ستاره بگیر.',`<div class="question"><div class="big">🏆</div><p>در این چالش از چهار مهارت ریاضی پرسش می‌بینی.</p><p>امتیاز فعلی تو: <b>${fa(score)}</b></p></div><div class="row" style="justify-content:center"><button class="primary" onclick="startChallenge()">شروع چالش</button></div>`)}
-function startChallenge(){let t=['addition','pattern','place','compare'][Math.floor(Math.random()*4)];openGame(t)}
+function challenge(){let tasks=['addition','pattern','place','compare'];shell('چالش قهرمان ریاضی','از مهارت‌های مختلف ریاضی پرسش می‌بینی؛ با هر پاسخ درست ستاره بگیر.',`<div class="question"><div class="big">🏆</div><p>در این چالش از چهار مهارت ریاضی پرسش می‌بینی.</p><p>امتیاز فعلی تو: <b>${fa(score)}</b></p></div><div class="row" style="justify-content:center"><button class="primary" onclick="startChallenge()">شروع چالش</button></div>`)}
+function startChallenge(){let games=['addition','pattern','place','compare','numberTrain','visualMath'];let t=games[Math.floor(Math.random()*games.length)];openGame(t)}
 </script></body></html>
