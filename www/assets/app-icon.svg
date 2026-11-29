@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#37b9ff"/><stop offset="1" stop-color="#d6f6ff"/></linearGradient>
+ <linearGradient id="board" x2="0" y2="1"><stop stop-color="#ffd36a"/><stop offset="1" stop-color="#df8c2d"/></linearGradient>
+ <linearGradient id="purple" x2="0" y2="1"><stop stop-color="#a36bff"/><stop offset="1" stop-color="#5936c9"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="512" height="512" rx="100" fill="url(#sky)"/>
+<circle cx="62" cy="91" r="37" fill="#fff" opacity=".55"/><circle cx="447" cy="112" r="48" fill="#fff" opacity=".5"/>
+<path d="M0 320 Q90 260 180 320 T360 315 T512 300 V512 H0Z" fill="#7bd36d"/>
+<path d="M360 210V112h112v174H360Z" fill="#fff4d7" stroke="#d99048" stroke-width="9"/><path d="M348 116h138l-69-52Z" fill="#f5a33d"/><path d="M380 151h27v36h-27zm48 0h27v36h-27z" fill="#72c9f3"/>
+<g transform="translate(90 90)">
+ <circle cx="88" cy="70" r="56" fill="#ffd1a7"/><path d="M31 68Q25 2 94 6q63 0 54 70-21-33-52-34-30 0-65 26" fill="#65351e"/>
+ <circle cx="68" cy="73" r="8" fill="#34251e"/><circle cx="112" cy="73" r="8" fill="#34251e"/><path d="M77 98q18 18 36 0" fill="none" stroke="#b94d45" stroke-width="7" stroke-linecap="round"/>
+ <path d="M38 135q48-25 99 0l24 105H14Z" fill="#268ee8"/><path d="M14 151L-3 215l24 9 30-65" fill="#268ee8"/><path d="M137 148l34 57-19 14-39-51" fill="#268ee8"/>
+ <path d="M5 176q-20-40-3-52 16-12 26 20l10 36Z" fill="#ffd1a7"/>
+</g>
+<g transform="translate(283 103)">
+ <path d="M16 77q-6-68 69-70 70 2 70 74v60H16Z" fill="#fff" stroke="#e9a2cf" stroke-width="9"/>
+ <circle cx="88" cy="85" r="49" fill="#ffd3b2"/><path d="M40 80q-4-67 53-68 48 0 55 62-31-28-58-27-28 0-50 33" fill="#56321f"/>
+ <circle cx="70" cy="88" r="7" fill="#35231d"/><circle cx="108" cy="88" r="7" fill="#35231d"/><path d="M75 110q15 14 29 0" fill="none" stroke="#b94d45" stroke-width="6" stroke-linecap="round"/>
+ <path d="M37 146q51-26 104 0l25 90H12Z" fill="#f36eae"/><path d="M146 137l18-53 15 6-15 69" fill="#ffd3b2"/>
+ <path d="M165 87l19-63 13 5-19 63Z" fill="#ffbf32" stroke="#d88721" stroke-width="4"/><path d="M184 24l7-17 7 20Z" fill="#42342c"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+ <rect x="22" y="12" width="90" height="65" rx="17" fill="#fff" stroke="#268ee8" stroke-width="6"/><text x="67" y="59" font-size="43" fill="#ed4f4f">۲</text>
+ <rect x="397" y="25" width="94" height="68" rx="17" fill="#fff" stroke="#268ee8" stroke-width="6"/><text x="444" y="72" font-size="42" fill="#36b96c">+</text>
+ <rect x="12" y="255" width="64" height="62" rx="14" fill="#ffcf43" stroke="#fff" stroke-width="5"/><text x="44" y="300" font-size="39" fill="#6743c6">۳</text>
+ <rect x="435" y="250" width="64" height="62" rx="14" fill="#7b5be3" stroke="#fff" stroke-width="5"/><text x="467" y="295" font-size="39" fill="#fff">۵</text>
+</g>
+<ellipse cx="256" cy="379" rx="225" ry="105" fill="#7b451b" opacity=".25" filter="url(#shadow)"/>
+<rect x="23" y="319" width="466" height="151" rx="32" fill="url(#board)" stroke="#a95d22" stroke-width="10"/>
+<path d="M42 344h428M42 449h428" stroke="#ffe5a3" stroke-width="5" opacity=".7"/>
+<text x="256" y="385" font-family="Tahoma,Arial,sans-serif" font-size="62" font-weight="900" text-anchor="middle" fill="#e82e3c" stroke="#fff" stroke-width="9" paint-order="stroke">ریاضی</text>
+<text x="256" y="433" font-family="Tahoma,Arial,sans-serif" font-size="34" font-weight="900" text-anchor="middle" fill="#175fb5" stroke="#fff" stroke-width="5" paint-order="stroke">برای کلاس اول</text>
+<rect x="47" y="463" width="418" height="39" rx="18" fill="url(#purple)" stroke="#4e2bad" stroke-width="4"/>
+<text x="256" y="489" font-family="Tahoma,Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">گروه فناوری علامه طباطبایی ۲ همدان</text>
+<g fill="#ffe14a" stroke="#fff" stroke-width="3"><path d="M37 365l8 17 19 2-14 12 4 18-17-10-16 10 4-18-14-12 19-2Z"/><path d="M475 365l8 17 19 2-14 12 4 18-17-10-16 10 4-18-14-12 19-2Z"/></g>
+</svg>
