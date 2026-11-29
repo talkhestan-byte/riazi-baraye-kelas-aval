@@ -67,7 +67,7 @@ function place(){
     let answered=false;
     numberOptions.forEach(v=>{
       const b=document.createElement('button');b.className='answer';b.textContent=fa(v);
-      b.onclick=()=>{if(answered)return;if(v===num){answered=true;reward(true,'آفرین! '+fa(tens)+' دهگان و '+fa(ones)+' یکان، عدد '+fa(num)+' را می‌سازند.');$('#placeChoices').querySelectorAll('button').forEach(x=>x.disabled=true)}else reward(false,'دهگان را در جایگاه خودش و یکان را در جایگاه خودش بخوان.')}};
+      b.onclick=()=>{if(answered)return;if(v===num){answered=true;reward(true,'آفرین! '+fa(tens)+' دهگان و '+fa(ones)+' یکان، عدد '+fa(num)+' را می‌سازند.');$('#placeChoices').querySelectorAll('button').forEach(x=>x.disabled=true)}else reward(false,'دهگان را در جایگاه خودش و یکان را در جایگاه خودش بخوان.');};
       $('#placeChoices').appendChild(b);
     });
     return;
