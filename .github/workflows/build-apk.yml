@@ -1,0 +1,47 @@
+name: ساخت نسخه اندروید
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: دریافت کد
+        uses: actions/checkout@v4
+
+      - name: نصب Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: نصب جاوا
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: نصب وابستگی‌ها
+        run: npm install
+
+      - name: ساخت پروژه اندروید
+        run: npx cap add android
+
+      - name: همگام‌سازی فایل‌ها
+        run: npx cap sync android
+
+      - name: ساخت APK آزمایشی
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: بارگذاری APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: riazi-baraye-kelas-aval-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
