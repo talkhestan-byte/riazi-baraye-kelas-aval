@@ -26,8 +26,14 @@ jobs:
       - name: نصب وابستگی‌ها
         run: npm install
 
+      - name: نصب ابزار ساخت آیکن اندروید
+        run: npm install --no-save @capacitor/assets
+
       - name: ساخت پروژه اندروید
         run: npx cap add android
+
+      - name: تولید آیکن‌های اندروید از فایل‌های assets
+        run: npx @capacitor/assets generate --android
 
       - name: همگام‌سازی فایل‌ها
         run: npx cap sync android
